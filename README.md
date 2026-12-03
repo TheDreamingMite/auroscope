@@ -2,6 +2,8 @@
 
 Контроллер подсветки и ЭКГ. Прошивка **2.1**.
 
+[Инструкция по прошивке версии 1.2](https://github.com/TheDreamingMite/auroscope/blob/ee9c543055a9426f3fdb49af8606402b688370c6/README.md)
+
 ## Прошивка
 
 Поместите `bootloader.bin`, `partitions.bin`, `boot_app0.bin`, `firmware.bin` из одной сборки в `~/esp32_firmware` на Raspberry Pi. Остановите программы, использующие USB-порт.
